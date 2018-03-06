@@ -1,4 +1,17 @@
-### Use Authentication
+## Use authentication
+
+### Use AuthProvider
+
+To use auth features you need to import AuthProvider.
+
+```typescript
+import {AuthProvider} from '@juztcode/angular-auth';
+
+@Injectable()
+export class LoginComponent {
+  constructor(private authProvider: AuthProvider){}
+}
+```
 
 #### login(requestBody: any): Promise<boolean>
 
